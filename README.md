@@ -33,7 +33,7 @@
     <td><strong>ZeiLand</strong></td>
     <td>A lightweight Dynamic Island for Windows 10/11</td>
     <td>C#, .NET, WPF</td>
-    <td><a href="https://github.com/kaandemirr/ZeiLand">GitHub</a> · <a href="https://github.com/kaandemirr/ZeiLand/releases/latest">Download</a></td>
+    <td><a href="https://github.com/zeigarn/ZeiLand">GitHub</a> · <a href="https://github.com/zeigarn/ZeiLand/releases/latest">Download</a></td>
   </tr>
   <tr>
     <td><strong>Zeidoku</strong></td>
@@ -51,13 +51,13 @@
     <td><strong>ZeiTown</strong></td>
     <td>A property board game for two to eight players on one screen</td>
     <td>React, TypeScript, Zustand</td>
-    <td><a href="https://demirkaan.com/projects/zeitown">Play</a> · <a href="https://github.com/kaandemirr/zeiTown">GitHub</a></td>
+    <td><a href="https://demirkaan.com/projects/zeitown">Play</a> · <a href="https://github.com/zeigarn/zeiTown">GitHub</a></td>
   </tr>
   <tr>
     <td><strong>Focus Timer</strong></td>
     <td>A focus timer with its own soundtrack</td>
     <td>JavaScript, Web Audio API</td>
-    <td><a href="https://demirkaan.com/projects/focustimer">Try it</a> · <a href="https://github.com/kaandemirr/JSmindfulFocus">GitHub</a></td>
+    <td><a href="https://demirkaan.com/projects/focustimer">Try it</a> · <a href="https://github.com/zeigarn/JSmindfulFocus">GitHub</a></td>
   </tr>
 </table>
 
