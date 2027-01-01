@@ -27,6 +27,22 @@ I'm Turkish, I live in Italy, and I'm in the final year of Information Engineeri
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://demirkaan.com/projects/zeilog"><img src="assets/zeilog.jpg" width="100%" alt="ZEILOG"></a>
+      <h3>ZEILOG</h3>
+      <p>Jobs, parts and invoices of a yacht maintenance firm in one place. Technicians record their work on board, even without a connection, and the office sees what each job cost.</p>
+      <p><sub>Python, FastAPI, PostgreSQL, React, TypeScript, Docker</sub></p>
+      <p><a href="https://demirkaan.com/projects/zeilog">See how it works</a> · Not released yet, private code</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/atlas.jpg" width="100%" alt="GenAI Adoption Atlas: a world map, striped where a figure is not certain">
+      <h3>GenAI Adoption Atlas</h3>
+      <p>Compares how deeply adults in 62 countries use generative AI, with OECD survey data, and shows how certain every figure is. An independent project, not affiliated with the OECD.</p>
+      <p><sub>Python, NumPy, React, TypeScript, ECharts</sub></p>
+      <p>Not released yet, private code</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://demirkaan.com/projects/zeiland"><img src="assets/zeiland.jpg" width="100%" alt="ZeiLand"></a>
       <h3>ZeiLand</h3>
       <p>A dock, a menu bar and a search in place of the Windows 11 taskbar and Start menu. Close it and Windows is back as it was.</p>
@@ -58,8 +74,6 @@ I'm Turkish, I live in Italy, and I'm in the final year of Information Engineeri
     </td>
   </tr>
 </table>
-
-I'm also working on [ZEILOG](https://demirkaan.com/projects/zeilog), which keeps the jobs, parts and invoices of a yacht maintenance firm in one place. It isn't public yet.
 
 ## What I work with
 
