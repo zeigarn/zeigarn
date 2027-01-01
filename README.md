@@ -54,7 +54,7 @@ I'm Turkish, I live in Italy, and I'm in the final year of Information Engineeri
       <h3>ZeiTown</h3>
       <p>A board game with 21 towns in Turkey, for two to eight players on one screen. Alone, you play against the computer.</p>
       <p><sub>TypeScript, three.js, React</sub></p>
-      <p><a href="https://demirkaan.com/projects/zeitown">Play</a> · <a href="https://github.com/zeigarn/zeiTown">First version, source code</a></p>
+      <p><a href="https://demirkaan.com/projects/zeitown">Play</a> · <a href="https://github.com/zeigarn/zeiTown">Source code</a></p>
     </td>
   </tr>
   <tr>
