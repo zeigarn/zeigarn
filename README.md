@@ -2,7 +2,7 @@
 
 I develop software for the web, Windows, macOS, iPhone and Android. I design my apps, write the code and publish them myself.
 
-I'm Turkish, I live in Italy, and I'm in the final year of Information Engineering at the University of Perugia. **I'm looking for an internship or a job.**
+I'm Turkish, I live in Italy, and I'm in the final year of a bachelor's degree in Engineering Management (L-8, Information Engineering) at the University of Perugia. **I'm looking for an internship or a job.**
 
 [demirkaan.com](https://demirkaan.com) · [LinkedIn](https://www.linkedin.com/in/kaandemirdev) · [Write to me](https://demirkaan.com/#contact)
 
