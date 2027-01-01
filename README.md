@@ -34,7 +34,7 @@ I'm Turkish, I live in Italy, and I'm in the final year of Information Engineeri
       <p><a href="https://demirkaan.com/projects/zeilog">See how it works</a> · Not released yet, private code</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/atlas.jpg" width="100%" alt="GenAI Adoption Atlas: a world map, striped where a figure is not certain">
+      <img src="assets/atlas-map.jpg" width="100%" alt="GenAI Adoption Atlas">
       <h3>GenAI Adoption Atlas</h3>
       <p>Compares how deeply adults in 62 countries use generative AI, with OECD survey data, and shows how certain every figure is. An independent project, not affiliated with the OECD.</p>
       <p><sub>Python, NumPy, React, TypeScript, ECharts</sub></p>
