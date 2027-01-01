@@ -1,4 +1,4 @@
-<a href="https://demirkaan.com"><img src="assets/banner.jpg" width="100%" alt="Kaan Demir"></a>
+<a href="https://demirkaan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" height="56" alt="Kaan Demir"></picture></a>
 
 I develop software for the web, Windows, iPhone and Android. I design my apps, write the code and publish them myself.
 
