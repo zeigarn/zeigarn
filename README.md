@@ -1,6 +1,6 @@
 <a href="https://demirkaan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" height="56" alt="Kaan Demir"></picture></a>
 
-I develop software for the web, Windows, iPhone and Android. I design my apps, write the code and publish them myself.
+I develop software for the web, Windows, macOS, iPhone and Android. I design my apps, write the code and publish them myself.
 
 I'm Turkish, I live in Italy, and I'm in the final year of Information Engineering at the University of Perugia. **I'm looking for an internship or a job.**
 
